@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Chantelle</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      isolation: isolate;
+      background: #ff00aa;
+      font-family: Impact, 'Arial Black', system-ui, sans-serif;
+    }
+    body::before {
+      content: '';
+      position: fixed;
+      inset: -30%;
+      z-index: -1;
+      background: linear-gradient(120deg, #ff00cc, #ffed00, #39ff14, #00e5ff, #a020f0, #ff00cc);
+      background-size: 300% 300%;
+      animation: neon 2s linear infinite;
+    }
+    h1 {
+      margin: 0;
+      padding: 0.12em;
+      font-size: clamp(2.5rem, 17vw, 22rem);
+      font-weight: 1000;
+      line-height: 1;
+      text-align: center;
+      white-space: nowrap;
+      color: #fff;
+      -webkit-text-stroke: 0.035em #000;
+      paint-order: stroke fill;
+      text-shadow: 0.025em 0.035em 0 #000, 0 0 0.1em #000;
+    }
+    @keyframes neon {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      body::before { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <h1>FUCK YOU</h1>
+</body>
+</html>
